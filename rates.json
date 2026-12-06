@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-05T16:55:28.530256Z",
+  "lastUpdated": "2026-12-06T16:54:36.509287Z",
   "rates": [
+    {
+      "date": "2026-12-06",
+      "rate": 0.205,
+      "source": "exchangerate-api.com"
+    },
     {
       "date": "2026-12-05",
       "rate": 0.205,
@@ -144,11 +149,6 @@
     {
       "date": "2026-11-06",
       "rate": 0.209,
-      "source": "exchangerate-api.com"
-    },
-    {
-      "date": "2026-11-05",
-      "rate": 0.207,
       "source": "exchangerate-api.com"
     }
   ]
